@@ -1,0 +1,108 @@
+@font-face{font-family:"Josefin Sans";font-weight:300;font-display:swap;src:url(josefin-sans-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:300;font-display:swap;src:url(open-sans-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Open Sans";font-weight:600;font-display:swap;src:url(open-sans-latin-600-normal.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f9f8;color:#4c5256;font:300 14px/1.9 "Open Sans",sans-serif;letter-spacing:1px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;vertical-align:middle}
+a{color:#9f8cd9;text-decoration:none}a:hover,a:focus{color:#4c5256}
+strong{font-weight:600;color:#202529}
+h1,h2,h3{font-family:"Josefin Sans",sans-serif;font-weight:300;color:#202529;line-height:1.1;margin:0}
+.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:9}
+.container{max-width:1170px;margin:0 auto}
+.site-header{position:sticky;top:0;z-index:5;background:rgba(53,58,62,.97);padding:26px 15px 16px;text-align:center}
+.site-title{font:300 36px/1.1 "Josefin Sans",sans-serif;margin:0}
+.site-title a{color:#fff}
+.site-desc{margin:18px 0 0;color:#a3a9ad;font-size:14px;line-height:26.6px}
+.main-nav{max-width:1170px;margin:14px auto 0}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center}
+.main-nav a{display:block;color:#fff;padding:13px 22.5px;line-height:26.6px;letter-spacing:2px}
+.main-nav a:hover{color:#9f8cd9}
+.nav-toggle{display:none}
+.page{display:flex;background:#fff;border:1px solid #eef2f1;margin-top:60px;margin-bottom:60px}
+main{flex:0 0 69.3%;padding:59px 59px 80px 60px;border-right:1px solid #f1f1f1;min-width:0}
+main h1{font-size:36px;margin-bottom:31px}
+main h2{font-size:30px;margin-bottom:22px}
+main h2 strong{font-weight:700}
+main h3{font-size:24px;margin-bottom:20px}
+main p{margin:0 0 20px}
+main::after,.entry::after{content:"";display:block;clear:both}
+.photo-left{float:left;margin:0 20px 0 0}
+.photo-center{display:block;margin:0 auto 20px}
+figure{margin:0 0 20px;text-align:center}figure img{display:block;margin:0 auto 10px}
+.reviews img{display:block;margin-bottom:8px}
+.btn{display:inline-block;color:#fff;font-size:18px;line-height:1.3;padding:9px 11px;border-radius:10px;border:1px solid #2a6f8b;background:linear-gradient(#6ba5b9 0,#3d87a2 50%,#2a6f8b 51%,#347d99 100%)}
+.btn:hover,.btn:focus{color:#fff;filter:brightness(1.1)}
+.sidebar{flex:1;min-width:0}
+.sidebar form{padding:29px 30px;border-bottom:1px solid #f1f1f1}
+.sidebar input{width:185px;max-width:100%;height:55px;padding:0 13px;border:1px solid #ebebeb;border-radius:3px;font:inherit;font-size:14px;letter-spacing:0;color:#4c5256}
+.site-footer{background:#202529;color:#a3a9ad}
+.site-footer a{color:#a3a9ad}.site-footer a:hover{color:#fff}
+.widgets{display:flex;gap:40px;padding:85px 34px;min-height:366px}
+.widgets>div:first-child{flex:0 0 268px}
+.widgets h3{color:#fff;font-size:24px;margin-bottom:36px}
+.widgets>*{align-self:flex-start}
+.social{display:flex;gap:5px;padding-left:4px}.social img{display:block;width:40px;height:40px}
+.foot-info{border-top:1px solid #2f3438;border-bottom:1px solid #2f3438}
+.foot-info .container{display:flex}
+.foot-brand{flex:0 0 357px;border-right:1px solid #2f3438;display:flex;align-items:center;justify-content:center;padding:60px 30px;text-align:center}
+.foot-brand h2{font-size:30px;max-width:260px}.foot-brand h2 a{color:#a3a9ad}
+.contacts{flex:1;display:flex;gap:40px;padding:50px 30px 50px 38px;align-items:center;text-align:center;max-width:796px}
+.contacts>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.contacts svg{width:22px;height:22px;fill:#a3a9ad;display:block;margin:0 auto;padding-bottom:0}
+.contacts span{display:block;border-top:1px solid #2f3438;margin-top:14px;padding-top:10px}
+.foot-bottom{display:flex;justify-content:space-between;gap:30px;padding:30px 45px 34px 29px}
+.foot-bottom ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:34px;max-width:520px}
+@media(max-width:1190px){.page{margin-left:15px;margin-right:15px}}
+@media(max-width:991px){
+.page{display:block}main{border-right:0;padding:40px 30px}
+.widgets,.foot-info .container,.foot-bottom{flex-wrap:wrap}.foot-brand{flex:1 0 100%;border-right:0;padding-bottom:10px}
+.contacts{flex:1 0 100%;max-width:none;padding:40px 30px}
+.site-header{position:static}
+.nav-toggle{display:inline-block;margin-top:14px;background:none;border:1px solid #a3a9ad;color:#fff;font:inherit;padding:8px 18px;border-radius:3px}
+.js .main-nav{display:none}.js .main-nav.open{display:block}.main-nav ul{display:block}.main-nav a{padding:8px}}
+@media(max-width:600px){
+main{padding:30px 20px}main h1{font-size:30px}main h2{font-size:24px}.site-title{font-size:28px}
+.photo-left{float:none;display:block;margin:0 auto 20px!important}
+.contacts{flex-direction:column}.contacts>div{width:100%}}
+
+/* Home page: white background, banner shown with no dark tint */
+body.home{background:#fff}
+.home .site-header{background:#353a3e}
+.home-banner{display:block;width:100%;height:auto;margin:0 auto}
+main.home-main{max-width:1130px;margin:0 auto;padding:92px 15px 20px;border:0}
+.home-main h3{font-size:18px;margin:30px 0 20px}.home-main h3 strong{font-weight:700}.home-main h3.big{font-size:22px}
+.home-main .intro-end{margin-bottom:110px}
+.home-main .center{text-align:center}.btn-lg{font-size:24px;padding:12px 13px;border-radius:13px}
+@media(max-width:600px){main.home-main{padding:40px 20px}.home-main .intro-end{margin-bottom:40px}.btn-lg{font-size:20px}}
+
+/* Instructors page */
+.instructors{text-align:center}.instructors h2{font-size:26px;margin:0 0 18px}
+.card{display:flex;flex-direction:column;align-items:center;max-width:500px;margin:0 auto 34px;padding:20px 26px;background:#efe9d8;color:#202529;font-weight:600;line-height:1.5;letter-spacing:.2px}
+.card:hover{color:#202529;filter:brightness(.97)}.card img{width:150px;height:150px;object-fit:cover;object-position:50% 20%;border-radius:4px}
+.card b{font-size:24px;margin:8px 0 4px}.card i{font-style:normal;color:#fff;background:#345b7c;border-radius:20px;padding:6px 22px;margin-top:14px}
+/* Darker body text: regular weight, near-black, same size */
+@font-face{font-family:"Open Sans";font-weight:400;font-display:swap;src:url(open-sans-latin-400-normal.woff2) format("woff2")}
+main p,main figcaption{color:#16191b;font-weight:400}
+main p a:not(.btn){color:#5a43ab}main p a:not(.btn):hover{color:#16191b}
+main .btn{font-weight:300}
+
+/* Drop-down menus */
+.main-nav li{position:relative}
+.main-nav .sub{display:none;position:absolute;left:22.5px;top:46px;width:240px;background:#1d1d23;text-align:left;z-index:6}
+.main-nav li:hover>.sub,.main-nav li:focus-within>.sub{display:block}
+.main-nav .sub a{padding:10px 20px}
+/* Lesson and information pages */
+main li,main td,main th{color:#16191b;font-weight:400}
+main ul{margin:0 0 20px;padding-left:40px}main .entry li{margin-bottom:8px}
+h1.sub{font-size:36px;margin:0 0 20px}h1.sub strong{font-weight:700}
+main h3{margin-top:6px}main h3 strong{font-weight:700}main h3 a:not(.btn){color:#5a43ab}
+.center{text-align:center}.photo-block{display:block;margin:0 0 20px}
+main table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:14px;line-height:1.5}
+main th,main td{border:1px solid #dadfde;padding:10px;text-align:left;vertical-align:top}main th{font-weight:600}
+.video,.map{margin:0 0 24px}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.map iframe{display:block;width:100%;height:300px;border:0}
+.mms{min-height:200px;margin-bottom:20px}
+.gscore{margin-bottom:24px;color:#16191b;font-weight:400}.gscore b{font-size:18px;font-weight:600}.gscore span{color:#c2560c}
+.review{padding-bottom:18px;border-bottom:1px solid #eee}
+.preview-note{border:1px dashed #9aa3a7;background:#f5f9f8;padding:24px;text-align:center;margin:0 0 24px;color:#16191b;font-weight:400}
+@media(max-width:991px){.main-nav .sub{display:block;position:static;width:auto;background:none;text-align:center;padding-bottom:8px}.main-nav .sub a{padding:5px;color:#c9ced1;font-size:13px}}
+@media(max-width:600px){h1.sub{font-size:28px}main ul{padding-left:22px}main table{font-size:12.5px;letter-spacing:.2px}main th,main td{padding:7px}}
